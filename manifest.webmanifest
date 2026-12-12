@@ -1,0 +1,11 @@
+{
+  "name": "StudySpace Arcade",
+  "short_name": "StudySpace",
+  "description": "A winter-themed browser arcade with original mini-games.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#10152a",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

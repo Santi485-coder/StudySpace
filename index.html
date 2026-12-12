@@ -7,12 +7,16 @@
   <title>StudySpace — Winter Arcade</title>
   <meta name="description" content="StudySpace is a colorful winter arcade with browser mini-games, favorites, search and game discovery.">
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="snow-layer" aria-hidden="true"></div>
   <header class="topbar">
     <a class="brand" href="#" aria-label="StudySpace home"><span class="brand-mark">✦</span><span>STUDY<span class="brand-accent">SPACE</span></span></a>
     <nav class="top-links" aria-label="Social links">
+      <button class="install-button" id="installApp" hidden>＋ Install app</button>
       <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
       <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
       <a href="https://www.snapchat.com/" target="_blank" rel="noopener noreferrer">Snapchat ↗</a>
@@ -86,7 +90,8 @@
 
   <div class="modal-backdrop" id="gameModal" hidden>
     <section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-top"><div><div class="eyebrow">NOW PLAYING</div><h2 id="modalTitle">Game</h2></div><button class="icon-button" id="closeModal" aria-label="Close game">✕</button></div>
+      <div class="modal-top"><div><div class="eyebrow"><span class="live-dot"></span> NOW PLAYING · STUDYSPACE ARCADE</div><h2 id="modalTitle">Game</h2></div><div class="modal-actions"><button class="icon-button" id="restartGame" title="Restart game" aria-label="Restart game">↻</button><button class="icon-button" id="fullscreenGame" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button><button class="icon-button" id="soundGame" title="Toggle interface sounds" aria-label="Toggle sounds">♫</button><button class="icon-button close-game" id="closeModal" aria-label="Close game">✕</button></div></div>
+      <div class="game-meta"><span class="game-live-dot"></span><span id="gameStatus">SESSION ACTIVE</span><span class="meta-divider">•</span><span>ESC TO EXIT</span><span class="meta-spacer"></span><span class="key-hint">FULLSCREEN <kbd>F</kbd></span></div>
       <div id="gameStage" class="game-stage"></div>
       <p class="game-help" id="gameHelp"></p>
     </section>
