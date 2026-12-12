@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b16">
-  <title>StudySpace — Play something awesome</title>
-  <meta name="description" content="A personal arcade with original browser mini-games, favorites, search and game discovery.">
+  <meta name="theme-color" content="#10152a">
+  <title>StudySpace — Winter Arcade</title>
+  <meta name="description" content="StudySpace is a colorful winter arcade with browser mini-games, favorites, search and game discovery.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="snow-layer" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="StudySpace home"><span class="brand-mark">N</span><span>NEON<span class="brand-accent">ARCADE</span></span></a>
+    <a class="brand" href="#" aria-label="StudySpace home"><span class="brand-mark">✦</span><span>STUDY<span class="brand-accent">SPACE</span></span></a>
     <nav class="top-links" aria-label="Social links">
       <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
       <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
@@ -22,9 +22,9 @@
   <main class="shell">
     <section class="hero">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="live-dot"></span> YOUR PERSONAL ARCADE</div>
-        <h1>Find your next<br><span class="gradient-text">high score.</span></h1>
-        <p>Pick a game, take a break, and chase a new personal best.</p>
+        <div class="eyebrow"><span class="live-dot"></span> ✨ WINTER ARCADE · DECEMBER EDITION</div>
+        <h1>Your next<br><span class="gradient-text">favorite game.</span></h1>
+        <p>Cozy up, explore something new, and chase a new personal best. Your little corner of fun for the season.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#games">Explore games <span>↓</span></a>
           <button class="button button-ghost" id="surpriseBtn">Surprise me ✦</button>
@@ -32,8 +32,8 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="arcade-cube"><span>PLAY</span><b>✦</b></div>
-        <div class="float-chip chip-one">+ 250 XP</div><div class="float-chip chip-two">NEW HIGH SCORE</div>
+        <div class="arcade-cube"><span>❄ PLAY</span><b>✦</b></div>
+        <div class="float-chip chip-one">❄ WINTER MODE</div><div class="float-chip chip-two">✦ GOOD VIBES ONLY</div>
       </div>
     </section>
 
@@ -45,8 +45,8 @@
 
     <section class="toolbar" id="games">
       <div>
-        <div class="eyebrow">THE GAME LIBRARY</div>
-        <h2>Choose your game</h2>
+        <div class="eyebrow">🎮 THE GAME LIBRARY</div>
+        <h2>Find your next favorite</h2>
       </div>
       <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games..." autocomplete="off"></label>
     </section>
@@ -61,8 +61,10 @@
       <button class="filter" data-filter="Favorites">♥ Favorites</button>
     </div>
 
-    <div class="section-heading"><h3 id="resultsHeading">Popular right now</h3><span>ORIGINAL MINI-GAMES + GAME DISCOVERY</span></div>
+    <div class="section-heading"><h3 id="resultsHeading">Popular right now</h3><span>12 EXPERIENCES · NEW THINGS TO TRY</span></div>
     <section class="game-grid" id="gameGrid" aria-live="polite"></section>
+
+    <section class="season-strip"><span class="season-icon">🎄</span><div><strong>A little extra winter magic</strong><p>Festive colors, frosty details, and fresh games to brighten your break.</p></div><span class="season-sparkle">✦ ❄ ✦</span></section>
 
     <section class="discover-panel">
       <div class="discover-icon">↗</div>
@@ -79,7 +81,7 @@
         <a href="https://www.snapchat.com/" target="_blank" rel="noopener noreferrer"><span class="social-icon">👻</span>Snapchat <b>↗</b></a>
       </div>
     </section>
-    <footer><a class="brand small" href="#"><span class="brand-mark">N</span><span>NEON<span class="brand-accent">ARCADE</span></span></a><span>Made for fun. Play responsibly.</span></footer>
+    <footer><a class="brand small" href="#"><span class="brand-mark">✦</span><span>STUDY<span class="brand-accent">SPACE</span></span></a><span>A little space to play, explore, and unwind. ❄</span></footer>
   </main>
 
   <div class="modal-backdrop" id="gameModal" hidden>

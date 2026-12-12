@@ -1,30 +1,22 @@
-# StudySpace
+# StudySpace — Winter Edition
 
-A static, responsive browser arcade with:
-- Search and category filters
-- Favorites saved in the browser
-- Ten original mini-games: Neon Snake, 2048 Neon, Tic-Tac-Toe, Brick Blitz, Memory Match, Reflex Rush, Neon Runner, Neon Racer, Hoop Shot, and Pixel Jumper
-- Discovery links for independent game categories
-- Links to YouTube, TikTok, and Snapchat
+A responsive browser arcade with original mini-games, search, category filters, favorites, and indie-game discovery links.
 
-## Run it locally
-Open `index.html` in a modern browser. No build step or server is required.
+## What's new
+- StudySpace branding throughout
+- Polished winter palette and seasonal details
+- Gentle animated snowfall
+- Custom CSS game thumbnails with distinct colors and visual effects (no extra image downloads)
+- More detailed game cards and clearer labels
+- Existing mini-games, search, filters, favorites, and links retained
 
-## Publish with GitHub Pages
-1. Sign in at https://github.com/ and create a **public** repository, for example `neon-arcade`.
-2. Choose **Add file → Upload files** and upload `index.html`, `style.css`, and `app.js` from this folder.
-3. Commit the files to the `main` branch.
-4. Open the repository's **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
-6. Wait for the Pages URL to appear in Settings → Pages. It normally looks like `https://YOUR-USERNAME.github.io/neon-arcade/`.
+## Preview locally
+Open `index.html` in a modern browser.
 
-GitHub Pages sites are public. Do not upload private information. Publishing may take a few minutes.
+## Update GitHub Pages
+1. Extract this ZIP.
+2. Open the `studyspace` folder.
+3. Upload and replace `index.html`, `style.css`, `app.js`, and `README.md` in the same GitHub repository folder where your current `index.html` lives.
+4. Commit changes. GitHub Pages will redeploy automatically.
 
-## Customize
-- Change the site name and page text in `index.html`.
-- Change colors and layout in `style.css`.
-- Add or edit game cards in the `games` array near the top of `app.js`.
-- Local games are original code in `app.js`. For third-party games, link to the creator's official page and respect its terms; do not copy proprietary game code or assets without permission.
-
-## Important
-This is a standalone game site, not Google Classroom and not affiliated with Google. It does not bypass school filters, network controls, or blocked-page restrictions. External sites may be unavailable on networks that restrict them. Use it where you have permission.
+If Pages publishes from `main / (root)`, keep `index.html`, `style.css`, and `app.js` together in the repository root.
